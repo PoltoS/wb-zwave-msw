@@ -1,3 +1,15 @@
+wb-zwave-msw (1.13) stable; urgency=medium
+
+  * Fix AGI reports
+  * Removed redundant definition
+  * Added delay for polling sensors
+  * Updated melodies by number and duration
+  * Speed up the loop function
+  * Add configuration parameters: 106 - Motion LED, 107 - Operation mode LED,
+    108 - Motion sensor sensitivity (default 300: ON at 300, OFF at 250)
+
+ -- amatilda <kpk@z-wave.me>  Sun, 29 Nov 2026 18:00:00 +0300
+
 wb-zwave-msw (1.12) stable; urgency=medium
 
   * Switch the license to The WB License (MIT-WB): Wiren Board

@@ -105,10 +105,16 @@ typedef enum
 
     WB_MSW_CONFIG_PARAMETER_MOTION_SENSITIVITY,
 
+    // IR Learn
+    WB_MSW_CONFIG_PARAMETER_IR_LEARN_ROM,
+
     WB_MSW_CONFIG_PARAMETER_LAST
 } WbMswConfigParameter;
 
 #define WB_MSW_MAX_CONFIG_PARAM ((WB_MSW_CONFIG_PARAMETER_LAST - WB_MSW_CONFIG_PARAMETER_FIRST) + 1)
+
+#define WB_MSW_IR_ROM_BANK_MAX 79        // WB-MSW v3 has 80 ROM banks (0..79) since FW 4.22.0
+#define WB_MSW_IR_LEARN_TIMEOUT_MS 10000 // Time to press the remote button while learning
 
 #define WB_MSW_UART_BAUD 9600
 #define WB_MSW_UART_MODE SERIAL_8N2
